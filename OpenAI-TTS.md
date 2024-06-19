@@ -18,3 +18,22 @@ Yes, like with all outputs from our API, the person who created them owns the ou
 ## Navigating the Challenges and Opportunities of Synthetic Voices
 - https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices/?ref=ai-recon.ghost.io
 
+***
+
+# Whisper
+https://github.com/openai/whisper
+
+## Whisper
+[[Blog]](https://openai.com/blog/whisper) [[Paper]](https://arxiv.org/abs/2212.04356) [[Model card]](https://github.com/openai/whisper/blob/main/model-card.md) [[Colab example]](https://colab.research.google.com/github/openai/whisper/blob/master/notebooks/LibriSpeech.ipynb)
+
+Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification.
+
+Approach![whisper](https://raw.githubusercontent.com/openai/whisper/main/approach.png)
+
+##  WhisperSpeech
+
+homepage: https://github.com/collabora/WhisperSpeech
+
+An Open Source text-to-speech system built by inverting Whisper.
+
+The general architecture is similar to [AudioLM](https://google-research.github.io/seanet/audiolm/examples/), [SPEAR TTS](https://google-research.github.io/seanet/speartts/examples/) from Google and [MusicGen](https://ai.honu.io/papers/musicgen/) from Meta. We avoided the NIH syndrome and built it on top of powerful Open Source models: [Whisper](https://github.com/openai/whisper) from OpenAI to generate semantic tokens and perform transcription, [EnCodec](https://github.com/facebookresearch/encodec) from Meta for acoustic modeling and [Vocos](https://github.com/charactr-platform/vocos) from Charactr Inc as the high-quality vocoder.

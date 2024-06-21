@@ -1,4 +1,4 @@
-## OpenAI
+# OpenAI
 [Text to speech](https://platform.openai.com/docs/guides/text-to-speech/text-to-speech)
 Learn how to turn text into lifelike spoken audio
 [Introduction](https://platform.openai.com/docs/guides/text-to-speech/introduction)
@@ -30,7 +30,7 @@ Whisper is a general-purpose speech recognition model. It is trained on a large 
 
 Approach![whisper](https://raw.githubusercontent.com/openai/whisper/main/approach.png)
 
-##  WhisperSpeech
+# WhisperSpeech
 
 homepage: https://github.com/collabora/WhisperSpeech
 

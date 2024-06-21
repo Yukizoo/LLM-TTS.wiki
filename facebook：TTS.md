@@ -1,4 +1,5 @@
-# :loud_sound: AudioSeal: Proactive Localized Watermarking
+
+# AudioSeal: Proactive Localized Watermarking
 
 <a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/-Python 3.8+-blue?style=for-the-badge&logo=python&logoColor=white"></a>
 <a href="https://black.readthedocs.io/en/stable/"><img alt="Code style: black" src="https://img.shields.io/badge/code%20style-black-black.svg?style=for-the-badge&labelColor=gray"></a>
@@ -12,7 +13,7 @@ More details can be found in the [paper](https://arxiv.org/abs/2401.17264).
 ![fig](https://github.com/facebookresearch/audioseal/assets/1453243/5d8cd96f-47b5-4c34-a3fa-7af386ed59f2)
 
 
-# EnCodec: High Fidelity Neural Audio Compression
+#  EnCodec: High Fidelity Neural Audio Compression
 ![linter badge](https://github.com/facebookresearch/encodec/workflows/linter/badge.svg)
 ![tests badge](https://github.com/facebookresearch/encodec/workflows/tests/badge.svg)
 

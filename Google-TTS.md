@@ -1,3 +1,5 @@
+# google tts service 
+- https://cloud.google.com/text-to-speech?hl=en#all-features
 # AudioLM:A Language Modeling Approach to Audio Generation
  
 - https://google-research.github.io/seanet/audiolm/examples/
